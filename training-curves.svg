@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 402" width="1000" height="402" role="img" aria-labelledby="title desc">
+<title id="title">V6.7 区域分支训练曲线</title>
+<desc id="desc">训练损失持续下降，校准集平均 Dice 在 CAFormer 第 11 轮和 ViT 第 14 轮最高。</desc>
+<rect width="1000" height="402" fill="#f8fafc" rx="14"/>
+<g font-family="Segoe UI, Microsoft YaHei, sans-serif" fill="#172c43">
+<text x="30.00" y="36.00" font-size="21" fill="#233b53" font-weight="700" text-anchor="start">区域分支训练记录</text>
+<text x="30.00" y="61.00" font-size="15" fill="#233b53" font-weight="400" text-anchor="start">24 轮训练   /   1,536 张训练图   /   384 张校准图</text>
+<path d="M735.00 39.00 L759.00 39.00" stroke="#0069a3" stroke-width="4" fill="none"/>
+<text x="766.00" y="45.00" font-size="16" fill="#0069a3" font-weight="600" text-anchor="start">CAFormer</text>
+<path d="M880.00 39.00 L904.00 39.00" stroke="#b24117" stroke-width="4" fill="none"/>
+<text x="911.00" y="45.00" font-size="16" fill="#b24117" font-weight="600" text-anchor="start">ViT</text>
+<text x="75.00" y="104.00" font-size="18" fill="#233b53" font-weight="600" text-anchor="start">训练损失</text>
+<text x="62.00" y="342.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="end">0.0</text>
+<path d="M75.00 337.00 L468.00 337.00" stroke="#d8e0e8" stroke-width="1" fill="none"/>
+<text x="62.00" y="290.25" font-size="14" fill="#4e6276" font-weight="400" text-anchor="end">0.5</text>
+<path d="M75.00 285.25 L468.00 285.25" stroke="#d8e0e8" stroke-width="1" fill="none"/>
+<text x="62.00" y="238.50" font-size="14" fill="#4e6276" font-weight="400" text-anchor="end">1.0</text>
+<path d="M75.00 233.50 L468.00 233.50" stroke="#d8e0e8" stroke-width="1" fill="none"/>
+<text x="62.00" y="186.75" font-size="14" fill="#4e6276" font-weight="400" text-anchor="end">1.5</text>
+<path d="M75.00 181.75 L468.00 181.75" stroke="#d8e0e8" stroke-width="1" fill="none"/>
+<text x="62.00" y="135.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="end">2.0</text>
+<path d="M75.00 130.00 L468.00 130.00" stroke="#d8e0e8" stroke-width="1" fill="none"/>
+<text x="75.00" y="361.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="middle">1</text>
+<text x="126.26" y="361.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="middle">4</text>
+<text x="194.61" y="361.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="middle">8</text>
+<text x="262.96" y="361.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="middle">12</text>
+<text x="331.30" y="361.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="middle">16</text>
+<text x="399.65" y="361.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="middle">20</text>
+<text x="468.00" y="361.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="middle">24</text>
+<text x="271.50" y="387.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="middle">训练轮次</text>
+<polyline points="75.00,137.81 92.09,224.33 109.17,248.77 126.26,260.93 143.35,268.20 160.43,274.11 177.52,277.36 194.61,279.79 211.70,282.32 228.78,284.01 245.87,285.96 262.96,287.53 280.04,289.05 297.13,290.76 314.22,292.00 331.30,292.98 348.39,293.94 365.48,294.89 382.57,295.52 399.65,295.79 416.74,296.17 433.83,296.44 450.91,296.52 468.00,296.79" stroke="#0069a3" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<polyline points="75.00,137.20 92.09,226.66 109.17,255.95 126.26,268.52 143.35,275.43 160.43,281.14 177.52,284.37 194.61,288.01 211.70,290.42 228.78,292.47 245.87,294.64 262.96,296.25 280.04,297.73 297.13,299.40 314.22,300.63 331.30,301.35 348.39,301.99 365.48,303.03 382.57,303.48 399.65,303.76 416.74,304.21 433.83,304.32 450.91,304.39 468.00,304.51" stroke="#b24117" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<text x="568.00" y="104.00" font-size="18" fill="#233b53" font-weight="600" text-anchor="start">校准集平均 Dice</text>
+<text x="555.00" y="342.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="end">0.0</text>
+<path d="M568.00 337.00 L961.00 337.00" stroke="#d8e0e8" stroke-width="1" fill="none"/>
+<text x="555.00" y="282.86" font-size="14" fill="#4e6276" font-weight="400" text-anchor="end">0.2</text>
+<path d="M568.00 277.86 L961.00 277.86" stroke="#d8e0e8" stroke-width="1" fill="none"/>
+<text x="555.00" y="223.71" font-size="14" fill="#4e6276" font-weight="400" text-anchor="end">0.4</text>
+<path d="M568.00 218.71 L961.00 218.71" stroke="#d8e0e8" stroke-width="1" fill="none"/>
+<text x="555.00" y="164.57" font-size="14" fill="#4e6276" font-weight="400" text-anchor="end">0.6</text>
+<path d="M568.00 159.57 L961.00 159.57" stroke="#d8e0e8" stroke-width="1" fill="none"/>
+<text x="555.00" y="135.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="end">0.7</text>
+<path d="M568.00 130.00 L961.00 130.00" stroke="#d8e0e8" stroke-width="1" fill="none"/>
+<text x="568.00" y="361.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="middle">1</text>
+<text x="619.26" y="361.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="middle">4</text>
+<text x="687.61" y="361.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="middle">8</text>
+<text x="755.96" y="361.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="middle">12</text>
+<text x="824.30" y="361.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="middle">16</text>
+<text x="892.65" y="361.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="middle">20</text>
+<text x="961.00" y="361.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="middle">24</text>
+<text x="764.50" y="387.00" font-size="14" fill="#4e6276" font-weight="400" text-anchor="middle">训练轮次</text>
+<polyline points="568.00,297.44 585.09,246.01 602.17,204.46 619.26,190.28 636.35,172.79 653.43,167.38 670.52,165.16 687.61,168.07 704.70,164.64 721.78,163.81 738.87,161.61 755.96,163.85 773.04,163.32 790.13,162.00 807.22,162.66 824.30,164.38 841.39,163.17 858.48,162.89 875.57,164.21 892.65,163.03 909.74,163.30 926.83,163.89 943.91,163.90 961.00,163.60" stroke="#0069a3" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<polyline points="568.00,295.69 585.09,233.95 602.17,189.41 619.26,175.35 636.35,158.04 653.43,157.91 670.52,152.11 687.61,152.49 704.70,153.34 721.78,154.45 738.87,151.24 755.96,151.19 773.04,154.20 790.13,149.43 807.22,152.24 824.30,151.21 841.39,150.93 858.48,150.76 875.57,150.95 892.65,150.71 909.74,150.59 926.83,150.68 943.91,150.61 961.00,150.78" stroke="#b24117" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<circle cx="738.87" cy="161.61" r="5.2" stroke="white" stroke-width="1.5" fill="#0069a3"/>
+<path d="M738.87 161.61 L749.87 195.61" stroke="#0069a3" stroke-width="1.4" fill="none"/>
+<text x="754.87" y="200.61" font-size="15" fill="#0069a3" font-weight="600" text-anchor="start">第 11 轮  0.5931</text>
+<circle cx="790.13" cy="149.43" r="5.2" stroke="white" stroke-width="1.5" fill="#b24117"/>
+<path d="M790.13 149.43 L801.13 118.43" stroke="#b24117" stroke-width="1.4" fill="none"/>
+<text x="806.13" y="123.43" font-size="15" fill="#b24117" font-weight="600" text-anchor="start">第 14 轮  0.6343</text>
+</g>
+</svg>
