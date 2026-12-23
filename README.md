@@ -1,14 +1,21 @@
-# Anime AI Detector · 动漫插画检测 V6.7
+# Anime AI Detector · 动漫插画检测
 
-用 **CAFormer** 和 **ViT** 在本地评估动漫插画的 AI 生成倾向。每份 ONNX 都能直接输出中文线索、置信度和位置响应图。两份一起使用时，示例程序会给出综合判断。
+用 **CAFormer** 和 **ViT** 在本地评估动漫插画的 AI 生成倾向。两份模型均可独立调用，配套程序会合并两路分数。
 
-**[下载 V6.7 双模型压缩包](https://github.com/lamirua/anime-ai-detector/releases/download/v6.7/anime-ai-detector-v6.7.zip)** · [使用与接口](USAGE.md) · [训练方法与过程](TRAINING.md) · [测试报告](TEST_REPORT.md) · [许可与署名](NOTICE.md)
+## 选择版本
 
-> **请保留人工复核。** 模型无法证明一张图片的创作过程。请勿仅凭分数或红旗提示指控作者、处理投稿或作出处罚决定。
+| 版本 | 每份 ONNX 的输出 | 下载与文档 |
+|---|---|---|
+| **V6.7 中文复核版**（最新版） | 分类分数、中文线索、方向、置信度和位置响应图 | [下载 ZIP](https://github.com/lamirua/anime-ai-detector/releases/download/v6.7/anime-ai-detector-v6.7.zip) · [使用方法](USAGE.md) · [训练](TRAINING.md) · [测试](TEST_REPORT.md) |
+| **V6.3 双模型分类版**（历史版本） | 单个分类输出，适合只需要分数的程序 | [下载 ZIP](https://github.com/lamirua/anime-ai-detector/releases/download/v6.3/anime-ai-detector-v6.3.zip) · [使用方法](https://github.com/lamirua/anime-ai-detector/blob/v6.3/USAGE.md) · [训练](https://github.com/lamirua/anime-ai-detector/blob/v6.3/TRAINING.md) · [测试](https://github.com/lamirua/anime-ai-detector/blob/v6.3/TEST_REPORT.md) |
 
-## 快速使用
+V6.7 保留 V6.3 的分类权重。两版的模型文件都叫 `ca.onnx` 和 `vit.onnx`，**请分目录解压**。V6.3 请使用 [v63_infer.py](https://github.com/lamirua/anime-ai-detector/blob/v6.3/v63_infer.py)。下文介绍 V6.7。
 
-在 [Releases](https://github.com/lamirua/anime-ai-detector/releases/tag/v6.7) 下载 `anime-ai-detector-v6.7.zip`，约 472 MB。GitHub 自动生成的 Source code 压缩包不含模型。将下载的发布包解压到同一文件夹，建议使用 64 位 Python 3.11。在该文件夹中运行以下命令，把图片路径改成自己的。
+> **请保留人工复核。** 模型无法证明一张图片的创作过程。请勿仅凭分数或局部提示指控作者、处理投稿或作出处罚决定。
+
+## V6.7 快速使用
+
+在 [Releases](https://github.com/lamirua/anime-ai-detector/releases/tag/v6.7) 下载 `anime-ai-detector-v6.7.zip`，约 470 MB。GitHub 自动生成的 Source code 压缩包不含模型。将下载的发布包解压到同一文件夹，建议使用 64 位 Python 3.11。在该文件夹中运行以下命令，把图片路径改成自己的。
 
 ```shell
 python -m pip install -r requirements.txt
